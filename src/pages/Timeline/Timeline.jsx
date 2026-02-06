@@ -14,77 +14,119 @@ import upsideDownBg from '../../assets/images/timeline/st_upsidedown.jpeg';
 const timelineData = {
     day1: [
         {
-            time: '08:00 AM',
-            title: 'Registration',
-            description: 'Collect your badge. Do not lose it. It is your only tether to reality in this place.',
-            icon: 'fingerprint',
-            mainIcon: 'badge'
+            time: '10:00 AM - 05:00 PM',
+            title: 'Paper presentation',
+            description: 'Unveiling the blueprints of the unknown. Present your research on the fringes of reality.',
+            icon: 'description',
+            mainIcon: 'article'
         },
         {
-            time: '10:00 AM',
-            title: 'Opening Keynote',
-            description: 'Dr. Brenner discusses the boundaries of the human mind and the dark potential that lies beyond.',
-            icon: 'record_voice_over',
-            mainIcon: 'mic_external_on'
+            time: '10:00 AM - 05:00 PM',
+            title: 'Hackathon',
+            description: 'Code your way through the darkness. 7 hours to build something that defies the laws of nature.',
+            icon: 'terminal',
+            mainIcon: 'code'
         },
         {
-            time: '12:30 PM',
-            title: 'The Feast',
-            description: 'A brief pause for consumption. The cafeteria is open. We advise avoiding the meat loaf.',
-            icon: 'soup_kitchen',
-            mainIcon: 'restaurant'
-        },
-        {
-            time: '03:00 PM',
-            title: 'Breakout: Psionics',
-            description: 'Practical applications of telekinesis in modern management structures.',
-            icon: 'science',
+            time: '10:30 AM - 01:30 PM',
+            title: 'GPT-athon',
+            description: 'Harness the power of artificial minds to solve challenges beyond human comprehension.',
+            icon: 'smart_toy',
             mainIcon: 'psychology'
         },
         {
-            time: '06:00 PM',
-            title: 'Final Ceremony',
-            description: 'The final chime rings. Attendance is mandatory for survival.',
-            icon: 'celebration',
-            mainIcon: 'notifications_active',
+            time: '10:30 AM - 03:00 PM',
+            title: 'RRR Coding',
+            description: 'Rapid, Relentless, Resourceful. Only the fastest minds will survive this rhythmic coding challenge.',
+            icon: 'speed',
+            mainIcon: 'timer'
+        },
+        {
+            time: '11:00 AM - 03:00 PM',
+            title: 'Treasure Hunt',
+            description: 'Follow the shadows. Find the artifacts before they find you.',
+            icon: 'explore',
+            mainIcon: 'map'
+        },
+        {
+            time: '02:00 PM - 05:00 PM',
+            title: 'Rapid chess',
+            description: 'A game of strategy where every second feels like an eternity. Checkmate the void.',
+            icon: 'grid_view',
+            mainIcon: 'playing_cards'
+        },
+        {
+            time: '02:00 PM - 05:00 PM',
+            title: 'Big Boss',
+            description: 'The ultimate leadership challenge. Who will emerge as the master of this domain?',
+            icon: 'visibility',
+            mainIcon: 'eye_tracking'
+        },
+        {
+            time: '03:00 PM - 05:00 PM',
+            title: 'Murder Mystery',
+            description: 'There has been a breach. Find the imposter before the gate closes.',
+            icon: 'search',
+            mainIcon: 'mystery'
+        },
+        {
+            time: '03:00 PM - 05:00 PM',
+            title: 'Object Odyssey',
+            description: 'Navigate through a collection of anomalous objects. Every item tells a story of the other side.',
+            icon: 'category',
+            mainIcon: 'inventory_2'
+        },
+        {
+            time: '05:00 PM - 08:00 PM',
+            title: 'E-Sports',
+            description: 'The final battle for supremacy in the digital arena. Victory is your only escape.',
+            icon: 'sports_esports',
+            mainIcon: 'stadia_controller',
             isSpecial: true
         }
     ],
     day2: [
         {
+            time: '09:00 AM - 12:00 PM',
+            title: 'Project Expo',
+            description: 'Showcasing the fruits of your labor. Proof that we are not alone in our curiosity.',
+            icon: 'rocket_launch',
+            mainIcon: 'campaign'
+        },
+        {
+            time: '09:00 AM - 12:00 PM',
+            title: 'Connections',
+            description: 'Linking minds across the divide. How well do you know your fellow travelers?',
+            icon: 'hub',
+            mainIcon: 'share_reviews'
+        },
+        {
             time: '09:00 AM',
-            title: 'Void Meditation',
-            description: 'Prepare your mind for the deep layers. Silence is mandatory.',
-            icon: 'self_improvement',
-            mainIcon: 'brightness_3'
+            title: 'IPL Auction',
+            description: 'A high-stakes bidding war for the ultimate team. Fortune favors the bold.',
+            icon: 'gavel',
+            mainIcon: 'bid_landscape'
         },
         {
-            time: '11:00 AM',
-            title: 'Neural Mapping',
-            description: 'Mapping the corridors of the mind. Some paths lead to nowhere.',
-            icon: 'neurology',
-            mainIcon: 'hub'
+            time: '02:00 PM - 04:00 PM',
+            title: 'Worst Design',
+            description: 'Embrace the chaos. Create something so intentionally flawed it becomes a masterpiece.',
+            icon: 'design_services',
+            mainIcon: 'brush'
         },
         {
-            time: '01:00 PM',
-            title: 'Rations Pulse',
-            description: 'Synthesized nutrients for the high-frequency traveler.',
-            icon: 'liquor',
-            mainIcon: 'water_drop'
+            time: '02:00 PM - 04:00 PM',
+            title: 'Web Design',
+            description: 'Crafting the interfaces of the future. Portals to new worlds, built with code.',
+            icon: 'html',
+            mainIcon: 'lan'
         },
         {
-            time: '04:00 PM',
-            title: 'Gate Stabilization',
-            description: 'Working together to keep the rift from closing prematurely.',
-            icon: 'settings_input_component',
-            mainIcon: 'cyclone'
-        },
-        {
-            time: '07:30 PM',
-            title: 'The Unbinding',
-            description: 'Releasing the ties to the physical world. The end is just the beginning.',
-            icon: 'emergency_home',
-            mainIcon: 'auto_awesome_motion',
+            time: '02:00 PM - 04:00 PM',
+            title: 'Snap_sense',
+            description: 'Capture the fleeting moments between realities. The lens never lies.',
+            icon: 'photo_camera',
+            mainIcon: 'camera',
             isSpecial: true
         }
     ]
@@ -244,7 +286,9 @@ const Timeline = () => {
                     <div className={`w-full h-48 bg-gradient-to-t transition-all duration-1000 ${activeDay === 'day1' ? 'from-black via-[#1a0505] to-transparent' : 'from-black via-[#05051a] to-transparent'} flex items-end justify-center pb-12 relative z-10`}>
                         <div className="flex flex-col items-center gap-4">
                             <span className="material-symbols-outlined text-red-900/40 text-4xl animate-spin-slow">hourglass_empty</span>
-                            <p className="text-red-800/40 text-xs font-benguiat tracking-[0.6em] uppercase animate-pulse">{activeDay === 'day1' ? 'He is here' : 'He is watching'}</p>
+                            <p className="text-red-800/40 text-xs font-benguiat tracking-[0.6em] uppercase animate-pulse">
+                                {activeDay === 'day1' ? 'THE RIFT IS OPENING' : 'BEYOND THE INTELLINA'}
+                            </p>
                         </div>
                     </div>
                 </div>
